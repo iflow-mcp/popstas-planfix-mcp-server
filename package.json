@@ -1,13 +1,12 @@
 {
-  "name": "@popstas/planfix-mcp-server",
+  "name": "@iflow-mcp/popstas-planfix-mcp-server",
   "version": "1.8.6",
   "description": "MCP server for Planfix API integration",
   "license": "MIT",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "planfix-mcp-server": "./dist/index.js",
-    "planfix-mcp-server-sse": "./dist/sse-server.js"
+    "iflow-mcp-popstas-planfix-mcp-server": "./dist/index.js"
   },
   "files": [
     "dist"
